@@ -63,6 +63,13 @@ export default function App() {
 
   return (
     <main className="main">
+      <div className="text">
+        <h1>Tenzies</h1>
+        <p>
+          Roll until all dice are the same. Click each die to freeze it at its
+          current value between rolls.
+        </p>
+      </div>
       <div className="holder">
         {gameWon ? <ReactConfetti /> : null} {diceElements}
       </div>
